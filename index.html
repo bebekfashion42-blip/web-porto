@@ -1,0 +1,154 @@
+---
+name: Chromatic Whimsy
+colors:
+  surface: '#faf9f5'
+  surface-dim: '#dbdad6'
+  surface-bright: '#faf9f5'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f4f4f0'
+  surface-container: '#efeeea'
+  surface-container-high: '#e9e8e4'
+  surface-container-highest: '#e3e2df'
+  on-surface: '#1b1c1a'
+  on-surface-variant: '#4f4447'
+  inverse-surface: '#2f312e'
+  inverse-on-surface: '#f2f1ed'
+  outline: '#807477'
+  outline-variant: '#d2c3c6'
+  surface-tint: '#755661'
+  primary: '#755661'
+  on-primary: '#ffffff'
+  primary-container: '#fad0dd'
+  on-primary-container: '#775762'
+  inverse-primary: '#e4bcc9'
+  secondary: '#575e72'
+  on-secondary: '#ffffff'
+  secondary-container: '#dbe2fa'
+  on-secondary-container: '#5d6478'
+  tertiary: '#486554'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#c3e2ce'
+  on-tertiary-container: '#496655'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#ffd9e4'
+  primary-fixed-dim: '#e4bcc9'
+  on-primary-fixed: '#2c141e'
+  on-primary-fixed-variant: '#5c3e49'
+  secondary-fixed: '#dbe2fa'
+  secondary-fixed-dim: '#bfc6dd'
+  on-secondary-fixed: '#141b2c'
+  on-secondary-fixed-variant: '#3f4759'
+  tertiary-fixed: '#caead6'
+  tertiary-fixed-dim: '#afceba'
+  on-tertiary-fixed: '#042014'
+  on-tertiary-fixed-variant: '#314d3e'
+  background: '#faf9f5'
+  on-background: '#1b1c1a'
+  surface-variant: '#e3e2df'
+typography:
+  display-lg:
+    fontFamily: Poppins
+    fontSize: 48px
+    fontWeight: '700'
+    lineHeight: 56px
+    letterSpacing: -0.02em
+  headline-lg:
+    fontFamily: Poppins
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+  headline-lg-mobile:
+    fontFamily: Poppins
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 32px
+  title-md:
+    fontFamily: Poppins
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 28px
+  body-lg:
+    fontFamily: Nunito Sans
+    fontSize: 18px
+    fontWeight: '400'
+    lineHeight: 28px
+  body-md:
+    fontFamily: Nunito Sans
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 24px
+  label-sm:
+    fontFamily: Nunito Sans
+    fontSize: 12px
+    fontWeight: '700'
+    lineHeight: 16px
+    letterSpacing: 0.05em
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  base: 8px
+  container-margin: 24px
+  gutter: 16px
+  stack-sm: 12px
+  stack-md: 24px
+  stack-lg: 48px
+---
+
+## Brand & Style
+This design system is built on the philosophy of "Handmade Joy." It targets an audience that values creativity, warmth, and playfulness, evoking an emotional response of comfort and cheer. 
+
+The aesthetic is **Cute Pastel Handmade**, blending **Minimalism** (to ensure clarity) with **Tactile/Skeuomorphic** accents. The interface should feel like a digital scrapbook: clean layouts punctuated by soft-edged shapes, subtle paper-like textures, and a "squishy" physical presence for interactive elements. The goal is to feel human-made rather than machine-generated.
+
+## Colors
+The palette utilizes a "soft rainbow" approach. To maintain legibility, the background of the application is a warm off-white (`#FDFCF8`). 
+
+Colors are used categorically to denote different sections or card types:
+- **Pink & Lavender:** Personal, creative, or social features.
+- **Mint & Blue:** Growth, stability, or professional tasks.
+- **Yellow:** Highlights, warnings, or celebratory moments.
+
+Text should never be pure black; instead, use a deep, warm charcoal (`#4B4453`) to maintain the soft aesthetic while ensuring high contrast against the pastel backgrounds.
+
+## Typography
+The typography pairing is designed for high readability with a friendly spirit. 
+- **Poppins** (Headlines) provides a geometric, modern structure that feels "bouncy" and optimistic.
+- **Nunito Sans** (Body) features rounded terminals that complement the handmade theme while remaining highly legible for long-form content.
+
+Use **Display-LG** sparingly for hero moments. For mobile views, strictly downscale headers to the mobile-specific tokens to prevent text overflow on smaller screens.
+
+## Layout & Spacing
+This design system uses a **Fluid Grid** model with high internal padding to create a "breathable" feel. 
+
+- **Desktop:** 12-column grid, 24px gutter, max-width 1200px.
+- **Tablet:** 8-column grid, 16px gutter.
+- **Mobile:** 4-column grid, 16px gutter.
+
+Spacing should follow a "loose" rhythm. Avoid tight clusters. Use large vertical gaps (`stack-lg`) between different colored sections to allow the eye to reset between the pastel shifts.
+
+## Elevation & Depth
+Depth is created through **Tonal Layers** and **Soft Shadows** rather than stark borders. 
+
+- **Surfaces:** Use 100% opacity pastel backgrounds for cards.
+- **Shadows:** Use "Cloud Shadows"—extremely diffused, low-opacity shadows (`blur: 20px, y: 8px`) with a slight color tint matching the surface (e.g., a pink card gets a soft pinkish-grey shadow).
+- **Pressed State:** Elements should "sink" slightly when interacted with, removing the shadow to simulate physical touch.
+
+## Shapes
+Shapes are exceptionally friendly. All containers and buttons use `rounded-lg` (1rem) or `rounded-xl` (1.5rem). Avoid sharp corners entirely. 
+
+To enhance the handmade feel, decorative elements (like icon backgrounds or highlight splotches) should use slightly imperfect, organic circles or "blob" shapes rather than perfect geometric primitives.
+
+## Components
+- **Buttons:** Large, "squishy" buttons with `rounded-xl` corners. Primary buttons use a 2px offset border in a darker shade of the button color to give a "sticker" look.
+- **Cards:** Use the `accent_palette` to color-code cards. Each card should have a 16px internal padding and a subtle inner-glow to look slightly convex.
+- **Chips:** Always pill-shaped. Use a secondary color background with a label in the high-contrast text color.
+- **Input Fields:** Off-white background with a soft 2px border that changes to the Primary Pink color on focus.
+- **Lists:** Items separated by wide spacing and soft-colored bullets (circles or hand-drawn checkmarks).
+- **Badges:** Small, circular badges for notifications, using a slightly more saturated version of the pastel palette for visibility.
