@@ -1,154 +1,483 @@
----
-name: Chromatic Whimsy
-colors:
-  surface: '#faf9f5'
-  surface-dim: '#dbdad6'
-  surface-bright: '#faf9f5'
-  surface-container-lowest: '#ffffff'
-  surface-container-low: '#f4f4f0'
-  surface-container: '#efeeea'
-  surface-container-high: '#e9e8e4'
-  surface-container-highest: '#e3e2df'
-  on-surface: '#1b1c1a'
-  on-surface-variant: '#4f4447'
-  inverse-surface: '#2f312e'
-  inverse-on-surface: '#f2f1ed'
-  outline: '#807477'
-  outline-variant: '#d2c3c6'
-  surface-tint: '#755661'
-  primary: '#755661'
-  on-primary: '#ffffff'
-  primary-container: '#fad0dd'
-  on-primary-container: '#775762'
-  inverse-primary: '#e4bcc9'
-  secondary: '#575e72'
-  on-secondary: '#ffffff'
-  secondary-container: '#dbe2fa'
-  on-secondary-container: '#5d6478'
-  tertiary: '#486554'
-  on-tertiary: '#ffffff'
-  tertiary-container: '#c3e2ce'
-  on-tertiary-container: '#496655'
-  error: '#ba1a1a'
-  on-error: '#ffffff'
-  error-container: '#ffdad6'
-  on-error-container: '#93000a'
-  primary-fixed: '#ffd9e4'
-  primary-fixed-dim: '#e4bcc9'
-  on-primary-fixed: '#2c141e'
-  on-primary-fixed-variant: '#5c3e49'
-  secondary-fixed: '#dbe2fa'
-  secondary-fixed-dim: '#bfc6dd'
-  on-secondary-fixed: '#141b2c'
-  on-secondary-fixed-variant: '#3f4759'
-  tertiary-fixed: '#caead6'
-  tertiary-fixed-dim: '#afceba'
-  on-tertiary-fixed: '#042014'
-  on-tertiary-fixed-variant: '#314d3e'
-  background: '#faf9f5'
-  on-background: '#1b1c1a'
-  surface-variant: '#e3e2df'
-typography:
-  display-lg:
-    fontFamily: Poppins
-    fontSize: 48px
-    fontWeight: '700'
-    lineHeight: 56px
-    letterSpacing: -0.02em
-  headline-lg:
-    fontFamily: Poppins
-    fontSize: 32px
-    fontWeight: '600'
-    lineHeight: 40px
-  headline-lg-mobile:
-    fontFamily: Poppins
-    fontSize: 24px
-    fontWeight: '600'
-    lineHeight: 32px
-  title-md:
-    fontFamily: Poppins
-    fontSize: 20px
-    fontWeight: '600'
-    lineHeight: 28px
-  body-lg:
-    fontFamily: Nunito Sans
-    fontSize: 18px
-    fontWeight: '400'
-    lineHeight: 28px
-  body-md:
-    fontFamily: Nunito Sans
-    fontSize: 16px
-    fontWeight: '400'
-    lineHeight: 24px
-  label-sm:
-    fontFamily: Nunito Sans
-    fontSize: 12px
-    fontWeight: '700'
-    lineHeight: 16px
-    letterSpacing: 0.05em
-rounded:
-  sm: 0.25rem
-  DEFAULT: 0.5rem
-  md: 0.75rem
-  lg: 1rem
-  xl: 1.5rem
-  full: 9999px
-spacing:
-  base: 8px
-  container-margin: 24px
-  gutter: 16px
-  stack-sm: 12px
-  stack-md: 24px
-  stack-lg: 48px
----
+<!DOCTYPE html><html class="light" lang="id" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Rizqi Bintang - Portfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#e0d8d9",
+                    "primary-fixed": "#ffd8e8",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#eee4a6",
+                    "tertiary-fixed": "#b4eee2",
+                    "secondary-container": "#eee4a6",
+                    "outline": "#807478",
+                    "surface-container-highest": "#e8e1e2",
+                    "primary": "#755664",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#eee6e7",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#b2ece0",
+                    "surface-tint": "#755664",
+                    "surface-bright": "#fff8f8",
+                    "on-tertiary-fixed": "#00201c",
+                    "on-background": "#1e1b1c",
+                    "background": "#fff8f8",
+                    "on-secondary-fixed": "#201c00",
+                    "on-secondary-container": "#6c6533",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#4e4448",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#124f47",
+                    "on-primary-fixed-variant": "#5b3e4c",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#e3bccc",
+                    "on-primary-fixed": "#2b1420",
+                    "on-surface": "#1e1b1c",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#665f2e",
+                    "surface-container": "#f4eced",
+                    "tertiary": "#2f685e",
+                    "on-primary-container": "#7a5a69",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#332f30",
+                    "on-tertiary-container": "#356d63",
+                    "surface": "#fff8f8",
+                    "surface-container-low": "#faf2f3",
+                    "outline-variant": "#d1c3c7",
+                    "on-secondary-fixed-variant": "#4e4719",
+                    "surface-variant": "#e8e1e2",
+                    "primary-container": "#ffd6e7",
+                    "secondary-fixed-dim": "#d2c88c",
+                    "tertiary-fixed-dim": "#99d2c6",
+                    "inverse-on-surface": "#f7eff0",
+                    "primary-fixed-dim": "#e3bccc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "xs": "4px",
+                    "margin-mobile": "20px",
+                    "xl": "80px",
+                    "md": "24px",
+                    "lg": "48px",
+                    "margin-desktop": "120px"
+            },
+            "fontFamily": {
+                    "headline-xl": [
+                            "Poppins"
+                    ],
+                    "headline-md": [
+                            "Poppins"
+                    ],
+                    "label-md": [
+                            "Nunito Sans"
+                    ],
+                    "body-md": [
+                            "Nunito Sans"
+                    ],
+                    "body-lg": [
+                            "Nunito Sans"
+                    ],
+                    "headline-lg": [
+                            "Poppins"
+                    ],
+                    "headline-lg-mobile": [
+                            "Poppins"
+                    ],
+                    "headline-xl-mobile": [
+                            "Poppins"
+                    ]
+            },
+            "fontSize": {
+                    "headline-xl": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-xl-mobile": [
+                            "36px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Soft minimalism & tactile playfulness custom styles */
+        .glass-card {
+            background: rgba(255, 253, 251, 0.9);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 214, 231, 0.6);
+            box-shadow: 0 8px 32px rgba(255, 214, 231, 0.2);
+        }
+        
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(255, 214, 231, 0.4);
+        }
+        
+        .wave-divider {
+            position: relative;
+            height: 20px;
+            width: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1200 120' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z' fill='%23ffd6e7' fill-opacity='0.5'%3E%3C/path%3E%3C/svg%3E");
+            background-size: cover;
+            background-position: center;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-sm shadow-[0_4px_20px_rgba(255,214,231,0.4)] z-50">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-full mx-auto">
+<div class="font-headline-lg text-headline-lg text-primary dark:text-primary-fixed cursor-pointer active:scale-95 transition-all">
+                Rizqi Bintang
+            </div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary pb-1 font-headline-md text-headline-md" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-headline-md text-headline-md hover:scale-105 transition-transform duration-300" href="#about">About</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-headline-md text-headline-md hover:scale-105 transition-transform duration-300" href="#products">Products</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-headline-md text-headline-md hover:scale-105 transition-transform duration-300" href="#showcase">Showcase</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-headline-md text-headline-md hover:scale-105 transition-transform duration-300" href="#gallery">Gallery</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-headline-md text-headline-md hover:scale-105 transition-transform duration-300" href="#contact">Contact</a>
+</nav>
+<div class="hidden md:flex">
+<a class="bg-primary text-on-primary font-label-md px-6 py-3 rounded-full hover:shadow-[0_4px_12px_rgba(255,214,231,0.8)] hover:-translate-y-1 transition-all duration-300 cursor-pointer active:scale-95" href="#contact">
+                    Hire Me
+                </a>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="px-margin-desktop py-xl min-h-[819px] flex items-center relative overflow-hidden" id="home">
+<!-- Decorative elements -->
+<div class="absolute top-10 left-10 text-primary-container opacity-50">
+<span class="material-symbols-outlined" style="font-size: 48px;">star</span>
+</div>
+<div class="absolute bottom-20 right-20 text-tertiary-container opacity-50">
+<span class="material-symbols-outlined" style="font-size: 64px;">favorite</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl w-full relative z-10 items-center">
+<div class="space-y-md">
+<div class="inline-block px-4 py-2 bg-primary-container/50 text-on-primary-container rounded-full font-label-md mb-2 border border-primary-fixed">
+                        ✨ Crafter &amp; Student
+                    </div>
+<h1 class="font-headline-xl text-headline-xl text-on-background">
+                        Halo! Saya <br>
+<span class="text-primary relative inline-block">
+                            Rizqi Bintang Aprilia
+                            <svg class="absolute w-full h-4 -bottom-1 left-0 text-secondary-container" preserveAspectRatio="none" viewBox="0 0 100 10">
+<path d="M0 5 Q 50 10 100 5" fill="transparent" stroke="currentColor" stroke-width="4"></path>
+</svg>
+</span> 👋
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Menciptakan kebahagiaan kecil melalui kerajinan tangan pastel yang manis. Setiap karya dibuat dengan cinta dan ketelitian untuk mencerahkan harimu.
+                    </p>
+<div class="flex gap-4 pt-4">
+<a class="bg-primary text-on-primary font-label-md px-8 py-4 rounded-full hover:shadow-[0_8px_20px_rgba(255,214,231,0.6)] hover:-translate-y-1 transition-all duration-300 flex items-center gap-2" href="#products">
+                            Lihat Produk
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="bg-surface text-primary border-2 border-primary-container font-label-md px-8 py-4 rounded-full hover:bg-primary-container/20 transition-all duration-300" href="#contact">
+                            Hubungi Saya
+                        </a>
+</div>
+</div>
+<div class="relative flex justify-center items-center">
+<div class="absolute inset-0 bg-primary-container/30 rounded-full blur-3xl transform scale-90"></div>
+<img alt="Hero Illustration" class="w-full max-w-md object-contain relative z-10 animate-[float_6s_ease-in-out_infinite]" data-alt="A delightful, high-quality 3D illustration or vibrant digital painting of a cute pastel-colored workspace. The scene features crafting materials like fluffy yarns, cute scissors, and tiny beads in shades of soft pink, mint green, and pale yellow. The lighting is soft, warm, and inviting, creating a gentle, handmade aesthetic with a 'kawaii' touch. A small, smiling character or cute animal mascot might be present." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ov1rBK-rRJwCc_remlTJTsAMy479_uDOHDhBusB4lWG4W0X2AgRLqOrtVEHkpCe8Mxkk6hhYISo0OiSNWXjZ0nMKM15XQAnncR5rSCTBTV9v_IcxyzVP74g9LQWCAFI5Nbyj2Uo1stoTGNhfO3wW95yW9Nnsy9LFCDExNt7kbShBPZ5R-iwVFhJyA6-VT6uUAL9L689PIWKe0f2HENueWzxe_Vwm3h91QP60EI9NmggeJs_DC9BpStXUDO3mz2_WwyZueZdcxxmDyQ">
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="px-margin-desktop py-xl bg-surface-container-low relative" id="about">
+<div class="wave-divider absolute top-0 left-0"></div>
+<div class="max-w-4xl mx-auto text-center space-y-lg relative z-10 pt-md">
+<h2 class="font-headline-lg text-headline-lg text-on-background flex items-center justify-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                    Tentang Saya
+                    <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</h2>
+<div class="glass-card p-xl rounded-[24px] text-center">
+<div class="w-24 h-24 bg-primary-container rounded-full mx-auto mb-6 flex items-center justify-center text-primary border-4 border-surface shadow-sm">
+<span class="material-symbols-outlined text-4xl">school</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Saya adalah seorang siswi di <strong>SMA Stella Duce 1</strong> yang memiliki passion besar dalam dunia kerajinan tangan. Melalui karya-karya handmade, saya belajar untuk menuangkan kreativitas dan ketelitian dalam setiap detail kecil. Bagi saya, setiap produk bukan sekadar benda, melainkan sepotong kebahagiaan yang bisa dibagikan.
+                    </p>
+</div>
+</div>
+</section>
+<!-- My Products Section -->
+<section class="px-margin-desktop py-xl relative" id="products">
+<div class="text-center space-y-4 mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Koleksi Produk</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">Gantungan kunci lucu dari kawat bulu, dibuat dengan penuh cinta.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter max-w-7xl mx-auto">
+<!-- Product Card 1 -->
+<div class="glass-card rounded-[24px] p-4 flex flex-col items-center text-center hover:-translate-y-2 transition-transform duration-300"><div class="w-full h-48 bg-primary-container/30 rounded-xl mb-4 flex items-center justify-center overflow-hidden"><img alt="Cloud Keychain" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VwMLAXWTkwRCw6abaFsuH0-A5J9QFIDGtiOm5M6QExvAiJpmQ9UEJYxBJojSq6c7LhoQpfcfM3SsbXepeVzDU8__EoYBgkxSBdP-0tnCKu_8eTXvvdPdLVyVww5s36PWv9TJPdLZhgA5BROW8e9aiLe3WFiUqP-m2CUxcARkjk5ZD6Agx9M6AVbKJNrGi3HCBioXM31fstqQkhgQoTTTLDqWVPPfIJARKtH5UTekdUt1Ur7jbeGTWmDKk"></div><h3 class="font-headline-md text-on-background mb-2">Cloud Keychain</h3><p class="font-body-lg text-primary font-bold mb-4">Rp 5.000</p><button class="w-full bg-primary/10 text-primary hover:bg-primary hover:text-on-primary border border-primary font-label-md py-2 rounded-full transition-colors">Pesan Sekarang</button></div>
+<!-- Product Card 2 -->
+<div class="glass-card rounded-[24px] p-4 flex flex-col items-center text-center hover:-translate-y-2 transition-transform duration-300"><div class="w-full h-48 bg-primary-container/30 rounded-xl mb-4 flex items-center justify-center overflow-hidden"><img alt="Heart Keychain" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VpYME47xB0AO-324t-XmKY7KSCoHdT73AYgwvCsfHbwZu9oOh4CEfpFqakzsdCMlbkfW-D7RuanNgqDBhKtgMTIvf8TAG85UOd8MeUeL5rGWXwvmkr3IUym33xQ_53EUyUGS-5KBYxi-Y-BYyNwwi44YIDUscYhidENclLt3hBYu41KLTMzM9MFYk_x_Nn6axWq4Vlc_Y_PRobpSTGCJawqTf-CNCgRTQ-tgtHS_kpeRIdXyDrxYooxQ"></div><h3 class="font-headline-md text-on-background mb-2">Heart Keychain</h3><p class="font-body-lg text-primary font-bold mb-4">Rp 5.000</p><button class="w-full bg-primary/10 text-primary hover:bg-primary hover:text-on-primary border border-primary font-label-md py-2 rounded-full transition-colors">Pesan Sekarang</button></div>
+<!-- Product Card 3 -->
+<div class="glass-card rounded-[24px] p-4 flex flex-col items-center text-center hover:-translate-y-2 transition-transform duration-300"><div class="w-full h-48 bg-primary-container/30 rounded-xl mb-4 flex items-center justify-center overflow-hidden"><img alt="Cat Keychain" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1U1SlkZya3mHKgcp3ZGYjWN1ZkQRn9pn7DCGZEzITrbYFNUfuDoyHb6We4rLIDoRUSqvwkpMpmeP6Ul0EMbctrUy8v3CMQhsQIe9r9FYFosZurfXuL3jRVCw5oyYDzkXHLUqyxjX44-Lj_dYeAl4t5qWcyk3mUuz4Qlb-nawXgJpwW9-U5q3xBWkfUlzzpqmdnW8u-Nuo51ALFbJGIpOTWU-yaGeZwTMjuJyiUvW3NrfgVJcRhrPA3FHg"></div><h3 class="font-headline-md text-on-background mb-2">Cat Keychain</h3><p class="font-body-lg text-primary font-bold mb-4">Rp 5.000</p><button class="w-full bg-primary/10 text-primary hover:bg-primary hover:text-on-primary border border-primary font-label-md py-2 rounded-full transition-colors">Pesan Sekarang</button></div>
+<!-- Product Card 4 -->
+<div class="glass-card rounded-[24px] p-4 flex flex-col items-center text-center hover:-translate-y-2 transition-transform duration-300"><div class="w-full h-48 bg-primary-container/30 rounded-xl mb-4 flex items-center justify-center overflow-hidden"><img alt="Star Keychain" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XJS2VUzIA9lKEtK_o6HRyFuVmTiSrvlpRvC3Syp7txwY7Tb2DQHM9yfMBx1RoiWv_nDJoiPOj7z3o8pe1evmRzGtXayErn4xlvk01Vuffv21bsXv9neHOkysggAoCfPkifjRozlMPQ-myWfx2fTpwCLQJvQPcDOZwPzSpOPTw6aOq1mpfijEsTvKlEWsAlK9BfXsUncdZODuAkPZ6dvGxcNxaYmxGIzZaQF7fMHHLgdT9KQyKoCJ6qX7U"></div><h3 class="font-headline-md text-on-background mb-2">Star Keychain</h3><p class="font-body-lg text-primary font-bold mb-4">Rp 5.000</p><button class="w-full bg-primary/10 text-primary hover:bg-primary hover:text-on-primary border border-primary font-label-md py-2 rounded-full transition-colors">Pesan Sekarang</button></div>
+</div>
+</section>
+<!-- Why My Product? Section -->
+<section class="px-margin-desktop py-xl bg-surface-container-low" id="why-my-product">
+<div class="text-center space-y-4 mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Kenapa Memilih Produk Kami?</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter max-w-7xl mx-auto">
+<div class="flex flex-col items-center text-center p-6 space-y-4">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center text-primary text-2xl">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<h3 class="font-headline-md">100% Handmade</h3>
+<p class="font-body-md text-on-surface-variant">Dibuat dengan teliti oleh tangan terampil.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 space-y-4">
+<div class="w-16 h-16 bg-tertiary-container rounded-full flex items-center justify-center text-on-tertiary-container text-2xl">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</div>
+<h3 class="font-headline-md">Lembut &amp; Soft</h3>
+<p class="font-body-md text-on-surface-variant">Material kawat bulu yang sangat halus dan nyaman.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 space-y-4">
+<div class="w-16 h-16 bg-[#FFF4B5] rounded-full flex items-center justify-center text-[#665f2e] text-2xl">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<h3 class="font-headline-md">Warna Ceria</h3>
+<p class="font-body-md text-on-surface-variant">Pilihan warna pastel yang manis dan ceria.</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 space-y-4">
+<div class="w-16 h-16 bg-[#D9C8FF] rounded-full flex items-center justify-center text-primary text-2xl">
+<span class="material-symbols-outlined">savings</span>
+</div>
+<h3 class="font-headline-md">Harga Terjangkau</h3>
+<p class="font-body-md text-on-surface-variant">Kualitas terbaik dengan harga yang sangat ramah kantong.</p>
+</div>
+</div>
+</section>
+<!-- Showcase Pembelajaran -->
+<section class="px-margin-desktop py-xl" id="showcase">
+<div class="text-center space-y-4 mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Showcase Pembelajaran</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">Hasil karya dan proyek selama proses belajar.</p>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-6 pb-8 snap-x max-w-7xl mx-auto">
+<div class="min-w-[300px] sm:min-w-[400px] h-64 bg-surface-container rounded-2xl flex-shrink-0 snap-center flex items-center justify-center border border-outline-variant shadow-sm relative"><img alt="Strawberry Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1XskJ1pjO6Lqq1Nnn-Ei474f98W_9zAPo3IX2e-wdu0Gqx5wPbHZyXdOHSiJcD_YaZl1OBVs2iUnVarBFXWmime1RX2FRZxBf-x_VcGtsir5SIZigGXfKpKl0lPMcoyuh0PyViF3B2ZplgSF2IKypCcHRkT0miCkXy00yM85iscJtsOBIryA3adRg3SH6mD34a9_dgpjhFWUu8jhnoTwLDo0QFSY8XaLEzg3H5H8XFssNX5XotbThdtZKc"><div class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-md px-4 py-2 rounded-xl"><p class="font-bold text-primary">Strawberry Keychain</p><p class="text-sm">Rp 5.000</p></div></div>
+<div class="min-w-[300px] sm:min-w-[400px] h-64 bg-surface-container rounded-2xl flex-shrink-0 snap-center flex items-center justify-center border border-outline-variant shadow-sm relative"><img alt="Butterfly Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1UobuWYIPoSimM_Xq3VmgCNLhrShn_yds9lFskKWqksCc5rPGeG80vZAgBJHlT9aMLt0grhNK_vvuXr1EZsEWc2cec7MXH2Y2_NV3PpEVhHHPvdk3WhC90QQm_5D0MvFimF7kEFvzUpeSBZiWLSUwrYE06JBJHorOtKdJ3XiC1GvpvBqD-DBfRbThsd2jNAyoyq7lKahMsywGHxIYnmWahYuWtk-Pk4d3Hs3v_4bqBOfUob5H9PBla2vFs"><div class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-md px-4 py-2 rounded-xl"><p class="font-bold text-primary">Butterfly Keychain</p><p class="text-sm">Rp 5.000</p></div></div>
+<div class="min-w-[300px] sm:min-w-[400px] h-64 bg-surface-container rounded-2xl flex-shrink-0 snap-center flex items-center justify-center border border-outline-variant shadow-sm relative"><img alt="Chick Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1WFgTAV4Rlpu1bs10piBAUEqCiqRbCO8VwPEW6zZMtcGzN-TBVnPmUZkYvMQ3eoJLZJhKpJmBavdXOplbcOTQWbgNXReRs8iQl9QXt9giQ6DbHjJpIcQa4mcMfFSBgfYWBhyec6KUBtQz1B24aEJi72-NBJnqMcnTGfJNiCptZUljJMJOTtlQNPsBNB6BIDbeeUR2V9sNZGpprPmPqprunqVKH7XtzRgVhqoplYn-Di0l6tkWDSnIgc9NA"><div class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-md px-4 py-2 rounded-xl"><p class="font-bold text-primary">Chick Keychain</p><p class="text-sm">Rp 5.000</p></div></div>
+<div class="min-w-[300px] sm:min-w-[400px] h-64 bg-surface-container rounded-2xl flex-shrink-0 snap-center flex items-center justify-center border border-outline-variant shadow-sm">
+<span class="font-headline-md text-outline">Workshop</span>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="px-margin-desktop py-xl bg-surface-container-low" id="gallery">
+<div class="text-center space-y-4 mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Galeri Kreatif</h2>
+</div>
+<div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 max-w-7xl mx-auto">
+<div class="break-inside-avoid bg-primary-container/20 rounded-2xl h-64 flex items-center justify-center border border-primary-container/50"><img alt="Bunny Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1UyiQyBB778ATyd4GPvmsYMjnbt9Cxzl6FNR7ykwVDCMiWY5yMc9UiQHNG5EiNfOm1WO5pEyKt5ysz23259CVTghfSBVtxxsRJXhRu9FWDS-oQy1fdKJlX-yYrRi8RFNd79QX8xy4FHfJTJR9Rde5oc723x2IJgj5D_7YuwgnZW-QBnO_N_yOLtLj8JSDg-si0CcGWRvTVVbmt7IBvNV9AWm3i71e0XqTJlkruStKdHTj_e_mo-78D8-f8"></div>
+<div class="break-inside-avoid bg-tertiary-container/20 rounded-2xl h-96 flex items-center justify-center border border-tertiary-container/50"><img alt="Bear Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1XSrWs1TPDiy2wg6iY4qC1yGMGdGrYLAvt4V8gfjlbROvC502GIdLTUbugQet8cPA7_6bzdmMS4dGmdcKvqEPo-S1-jq4jtR0MX3EuvJDBi-RgVQj9uTv7jJUQLgp-XgQRsFv-dqF-uso6iNOUKGEkUNyKbUKDkYLp90jUSSv8VhTwGGmcA9Edx28XTS3U7yVop_Zo6vvkayk2Sjekf8pjvqkpM1L75m7mUhtyVIP19LMObdAQQv8XxyK0"></div>
+<div class="break-inside-avoid bg-primary-container/20 rounded-2xl h-48 flex items-center justify-center border border-primary-container/50"><img alt="Flower Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1W07PAt-wspkS2thyF4cX9AWGiIJSvanI5w1BcZTKk9jROMMPQUEHnMPQcp9ZaL4IZ-565YCXDjtXAVCfMLYj6OmOl-nUvIrl3nuHFGcWZuFs0JJntbiwJiw14NE9eBguMvP94xitMIH9Ql0M3zeoLsMxhQ1omqHmb4zIDB__mk5gj152D4Jtq4shceFmTzf9_-eqQ11ZhnSDcgBzew-WDi9bmXczFRSxsaxgaxERHUAZo0X4NZTrzARrA"></div>
+<div class="break-inside-avoid bg-secondary-container/20 rounded-2xl h-72 flex items-center justify-center border border-secondary-container/50"><img alt="Dinosaur Keychain" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1Wh2aCIRrCbvDYs-Kem3vJLXfFF4tXjDqaUgM3Dff5hgmrfQopftAA7NxvUOirO_j6IyNFobCs3aaHXIfhWr_3r4J-_gtRiKR9lIqVpi7bRETb3t4_yVEs64Dubjyi2uz8MQCkuT4Tnm7u7dj9YgdvMUlaTUmGiGyW42cjF_Pzx4YGL7BrQpEjRX5-XsbO8iZaRm58yOmUQiyCv4FroeEnm9-wZV6BAI79FpliNs0AZpOZF-9egn_jUIuI"></div>
+<div class="break-inside-avoid bg-primary-container/20 rounded-2xl h-80 flex items-center justify-center border border-primary-container/50"><img alt="Crafting Process Behind the Scenes" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1XvLMe30FZ6u8spp3W_iu3UOQ6VXt0BsqnN_ES37voBcZU-pnt-p4Z0-R91JWbEf7bftsNDHSFfyeW5F3le-7N1Gw1fLncHBepxHeCi_woPWS-BtMgi6gUfm_9LKFlQaiirfzf7ZRZw7OH02j-oq5nb_l9qQnH84COgujq0AqwV5-aQsD08c42zYfluO-S7rLEgy7RHetGrYuIeM1PKvM7-09jDG_c7I7fMmLhOcVyslRGUNur1QjPRr8M"></div>
+<div class="break-inside-avoid bg-tertiary-container/20 rounded-2xl h-56 flex items-center justify-center border border-tertiary-container/50"><img alt="Cloud Keychain Detail" class="w-full h-full object-cover rounded-2xl" src="https://lh3.googleusercontent.com/aida/AEtjO1VwMLAXWTkwRCw6abaFsuH0-A5J9QFIDGtiOm5M6QExvAiJpmQ9UEJYxBJojSq6c7LhoQpfcfM3SsbXepeVzDU8__EoYBgkxSBdP-0tnCKu_8eTXvvdPdLVyVww5s36PWv9TJPdLZhgA5BROW8e9aiLe3WFiUqP-m2CUxcARkjk5ZD6Agx9M6AVbKJNrGi3HCBioXM31fstqQkhgQoTTTLDqWVPPfIJARKtH5UTekdUt1Ur7jbeGTWmDKk"></div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="px-margin-desktop py-xl" id="testimonials">
+<div class="text-center space-y-4 mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Apa Kata Mereka?</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-7xl mx-auto">
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<div class="flex text-[#FFD700]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic">"Lucu banget! Warnanya juga pastel soft gitu, pas buat gantungan tas."</p>
+<p class="font-label-md font-bold">- Teman Sekolah</p>
+</div>
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<div class="flex text-[#FFD700]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic">"Harganya murah tapi kualitasnya nggak murahan. Recommended!"</p>
+<p class="font-label-md font-bold">- Pembeli Online</p>
+</div>
+<div class="glass-card p-6 rounded-2xl space-y-4">
+<div class="flex text-[#FFD700]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic">"Bisa custom bentuk juga, penjualnya ramah banget. Suka deh!"</p>
+<p class="font-label-md font-bold">- Pelanggan Setia</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl px-margin-desktop text-center relative" id="cta" style="background-color: #FF8E72;">
+<div class="absolute inset-0 bg-white/10 opacity-50 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/20 to-transparent"></div>
+<div class="max-w-3xl mx-auto relative z-10 space-y-6 text-white">
+<h2 class="font-headline-xl text-headline-xl">Tertarik Membeli?</h2>
+<p class="font-body-lg">Pesan sekarang dan dapatkan gantungan kunci lucu buatan tangan khusus untukmu!</p>
+<button class="bg-white text-[#FF8E72] font-headline-md px-10 py-4 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 mt-4">
+            Pesan Sekarang!
+        </button>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-margin-desktop py-xl bg-surface text-center" id="contact">
+<div class="max-w-2xl mx-auto space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-primary">Hubungi Saya</h2>
+<p class="font-body-md text-on-surface-variant">Ada pertanyaan atau ingin custom order? Silakan hubungi saya melalui WhatsApp atau media sosial.</p>
+<div class="flex justify-center gap-6">
+<a class="flex flex-col items-center gap-2 text-primary hover:text-tertiary transition-colors" href="https://wa.me/62895634344831" target="_blank">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center text-3xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<span class="font-label-md">WhatsApp</span>
+</a>
+<a class="flex flex-col items-center gap-2 text-primary hover:text-tertiary transition-colors" href="#">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center text-3xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined">photo_camera</span>
+</div>
+<span class="font-label-md">Instagram</span>
+</a>
+<a class="flex flex-col items-center gap-2 text-primary hover:text-tertiary transition-colors" href="#">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center text-3xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<span class="font-label-md">Email</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-highest w-full rounded-t-xl bg-surface-container dark:bg-surface-container-highest border-t border-primary-container/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-lg space-y-md md:space-y-0">
+<div class="font-headline-md text-headline-md text-primary">
+                    Rizqi Bintang
+                </div>
+<div class="font-body-md text-body-md text-on-surface-variant text-center">
+                    © 2026 Rizqi Bintang Aprilia. Hand-crafted with love.
+                </div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed underline decoration-dotted transition-all duration-200 font-label-md" href="#">Instagram</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed underline decoration-dotted transition-all duration-200 font-label-md" href="#">WhatsApp</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed underline decoration-dotted transition-all duration-200 font-label-md" href="#">LinkedIn</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed underline decoration-dotted transition-all duration-200 font-label-md" href="#">Email</a>
+</div>
+</div>
+</footer>
+</main>
+<style>
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
 
-## Brand & Style
-This design system is built on the philosophy of "Handmade Joy." It targets an audience that values creativity, warmth, and playfulness, evoking an emotional response of comfort and cheer. 
 
-The aesthetic is **Cute Pastel Handmade**, blending **Minimalism** (to ensure clarity) with **Tactile/Skeuomorphic** accents. The interface should feel like a digital scrapbook: clean layouts punctuated by soft-edged shapes, subtle paper-like textures, and a "squishy" physical presence for interactive elements. The goal is to feel human-made rather than machine-generated.
 
-## Colors
-The palette utilizes a "soft rainbow" approach. To maintain legibility, the background of the application is a warm off-white (`#FDFCF8`). 
 
-Colors are used categorically to denote different sections or card types:
-- **Pink & Lavender:** Personal, creative, or social features.
-- **Mint & Blue:** Growth, stability, or professional tasks.
-- **Yellow:** Highlights, warnings, or celebratory moments.
-
-Text should never be pure black; instead, use a deep, warm charcoal (`#4B4453`) to maintain the soft aesthetic while ensuring high contrast against the pastel backgrounds.
-
-## Typography
-The typography pairing is designed for high readability with a friendly spirit. 
-- **Poppins** (Headlines) provides a geometric, modern structure that feels "bouncy" and optimistic.
-- **Nunito Sans** (Body) features rounded terminals that complement the handmade theme while remaining highly legible for long-form content.
-
-Use **Display-LG** sparingly for hero moments. For mobile views, strictly downscale headers to the mobile-specific tokens to prevent text overflow on smaller screens.
-
-## Layout & Spacing
-This design system uses a **Fluid Grid** model with high internal padding to create a "breathable" feel. 
-
-- **Desktop:** 12-column grid, 24px gutter, max-width 1200px.
-- **Tablet:** 8-column grid, 16px gutter.
-- **Mobile:** 4-column grid, 16px gutter.
-
-Spacing should follow a "loose" rhythm. Avoid tight clusters. Use large vertical gaps (`stack-lg`) between different colored sections to allow the eye to reset between the pastel shifts.
-
-## Elevation & Depth
-Depth is created through **Tonal Layers** and **Soft Shadows** rather than stark borders. 
-
-- **Surfaces:** Use 100% opacity pastel backgrounds for cards.
-- **Shadows:** Use "Cloud Shadows"—extremely diffused, low-opacity shadows (`blur: 20px, y: 8px`) with a slight color tint matching the surface (e.g., a pink card gets a soft pinkish-grey shadow).
-- **Pressed State:** Elements should "sink" slightly when interacted with, removing the shadow to simulate physical touch.
-
-## Shapes
-Shapes are exceptionally friendly. All containers and buttons use `rounded-lg` (1rem) or `rounded-xl` (1.5rem). Avoid sharp corners entirely. 
-
-To enhance the handmade feel, decorative elements (like icon backgrounds or highlight splotches) should use slightly imperfect, organic circles or "blob" shapes rather than perfect geometric primitives.
-
-## Components
-- **Buttons:** Large, "squishy" buttons with `rounded-xl` corners. Primary buttons use a 2px offset border in a darker shade of the button color to give a "sticker" look.
-- **Cards:** Use the `accent_palette` to color-code cards. Each card should have a 16px internal padding and a subtle inner-glow to look slightly convex.
-- **Chips:** Always pill-shaped. Use a secondary color background with a label in the high-contrast text color.
-- **Input Fields:** Off-white background with a soft 2px border that changes to the Primary Pink color on focus.
-- **Lists:** Items separated by wide spacing and soft-colored bullets (circles or hand-drawn checkmarks).
-- **Badges:** Small, circular badges for notifications, using a slightly more saturated version of the pastel palette for visibility.
+</body></html>
